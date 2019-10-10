@@ -5,9 +5,10 @@
 Este proyecto se basa en la construcción de un generador de código el cual produce unos archivos que son escritos en leguaje ST (lenguaje compilado por PLCs), archivos donde se implementan rutinas de control para procesos de producción automática (automatización industrial). 
 
 ## Los integrantes del proyecto son:
-•	Alex Romero Mendoza, contacto: a.romero4@uniandes.edu.co
-•	Johan Prieto Vargas, contacto: jm.prieto@uniandes.edu.co		
-•	Esteban Reyes Marcelo, contacto: e.reyesm@uniandes.edu.co
+
+* Alex Romero Mendoza, contacto: a.romero4@uniandes.edu.co
+* Johan Prieto Vargas, contacto: jm.prieto@uniandes.edu.co		
+* Esteban Reyes Marcelo, contacto: e.reyesm@uniandes.edu.co
 
 Para empaparte sobre el proyecto completamente te invitamos a que continúes leyendo la Wiki en la página “Estado del arte” 
 
