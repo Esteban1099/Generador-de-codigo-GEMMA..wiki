@@ -14,7 +14,9 @@ Un ejemplo, el proceso de sellado y empaque de botellas de agua  varía de acuer
 
 En esta imagen podemos ver como existen modos operacionales (OMs) son los rectángulos que tienen etiquetas con la letra A, B y C sumado a números entre 1 y 7, estos OMs se agruparon en modos operacionales macro (Macro OMs) los cuales se ven como rectángulos pintados en color (amarillo, rojo y verde) y finalmente las transiciones que pueden existir entre OMs y Macro OMs que son las flechas en azul.
 Si desean conocer más profundamente el GEMMA pueden leer el artículo en el siguiente link:
+
 https://www.researchgate.net/publication/282152113_GEMMA_Una_Herramienta_Universal_para_la_Automatizacion_de_Procesos
+
 Teniendo claro el GEMMA, entendemos que es un modelo el cual se puede instanciar de acuerdo a las particularidades del proceso que se desee automatizar, esto quiere decir que no todos los procesos tienen los mismos OMs o que deben tener estrictamente todos los OMs del GEMMA; simplemente el proceso X que deseemos automatizar debe respetar los estándares del GEMMA es decir contar únicamente con los OMs que el GEMMA propone y de igual manera respetar las transiciones entre los mismos.
 
 Se preguntaran, si la rutina de control cambia con cada OM entonces ¿Por cada OM se debe programar una tarea particular?, pues ¡sí!
