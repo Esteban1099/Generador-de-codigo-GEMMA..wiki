@@ -58,5 +58,5 @@ En este punto te das cuenta que nuestro proyecto está basado en otro proyecto e
 
 Ya contemplados los stakeholders, las soluciones existentes a este problema y la posibilidad de hablar con los creadores del patrón de diseño de software basado en GEMMA para módulos de automatización industrial (Giacomo Barbieri y David Gutiérrez) podemos pensar en los requerimientos que debe satisfacer nuestro generador de código  GEMMA.
 
-Los requerimientos los puedes ver en la página “Requerimientos generador de código GEMMA”
+Los requerimientos los puedes ver en la página “Requerimientos y alcance generador de código GEMMA”
 
