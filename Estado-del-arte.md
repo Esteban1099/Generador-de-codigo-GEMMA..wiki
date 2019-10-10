@@ -32,3 +32,14 @@ Para conocer a profundidad sobre este patrón de diseños de software para la au
 ¡Ya tenemos claro el problema! 
 
 ![](https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/06/706a90e8a411e6beb521d6b7344c25/solucion_problemas_curso_4.png?auto=format%2Ccompress&dpr=2.625)
+
+Pero, ¿Quiénes serán los stakeholders que se ven involucrados en este problema?
+
+Analizando el contexto del problema identificamos los siguientes stakeholders:
+
+* Los dueños de las plantas de producción industrial automatizada, estos desean aumentar la eficiencia de quienes programan los procesos industriales en los PLCs (sus trabajadores). Dado que el generador de código permite ahorrar tiempo y evitar errores en la labor de programación de los procesos en la planta  implican que se aumente la eficiencia de quienes se encargan de realizar esta labor.
+
+* El gremio perteneciente a la automatización de procesos industriales, estos tienen como objetivo la inclusión de nuevas tecnologías como MDE para los procesos industriales lo cual se implementado en una herramienta tecnológica como un generador de código. 
+
+* Los ingenieros mecánicos quienes se encargan de programar los procesos industriales en los PLCs, estos quieren que el generador de código que crearemos les ahorre tiempo en codificación de tareas repetitivas y que implementen el patrón de diseño de código para la automatización industrial basada en el GEMMA (Patrón nombrado anteriormente).
+
