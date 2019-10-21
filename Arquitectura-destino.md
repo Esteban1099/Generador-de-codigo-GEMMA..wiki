@@ -5,7 +5,7 @@
 Para empezar quisiéramos contarles que existen diferentes ambientes de desarrollo para programar rutinas de control en diferentes PLCs. Para nutro generador de código GEMMA el IDE sobre el cual trabajaremos es CoDeSys, este es un entorno para desarrollar lógica sobre PLCs de referencia: IEC 61131-3.
 Si desean descargarlo e interactuar con el mismo ustedes directamente en el link a continuación lo podrán descargar:
 
-https://www.dropbox.com/s/03geq56grv4dd27/Setup_CODESYSV35SP9Patch4.exe?dl=0 
+https://www.codesys.com/ 
 
 Ahora bien podemos encontrar que este IDE permite crear un nuevo proyecto donde se implementan las rutinas de control de cada PLC, al crear un nuevo proyecto en blanco notamos que se genera la siguiente estructura en CoDeSys.
 
