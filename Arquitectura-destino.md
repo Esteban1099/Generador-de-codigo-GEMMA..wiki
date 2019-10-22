@@ -28,7 +28,7 @@ Esto en CoDeSys se vería de la siguiente manera:
 
 ![](https://scontent.fbog2-3.fna.fbcdn.net/v/t1.0-9/73346480_2588871234667020_7381395623141965824_n.jpg?_nc_cat=109&_nc_oc=AQmHTmj_lmdh21ZLq6kudyPYb9gOdvMdGl1cS-wb2aj8MxMwe4W1FjmmkDfwf3eEqZM&_nc_ht=scontent.fbog2-3.fna&oh=1172436318664fe0f6ff8187eb7a1430&oe=5E57E01A)
  
-Bien, entonces acá nace la siguiente pregunta ¿estos objetos en el explorador der archivos se deben ver con alguna extensión especial o cómo?, pues lastimosamente no es así, CoDeSys realiza para cada proyecto un archivo .project el cual comprime todos estos objetos anteriormente explicados, lo vemos así:
+Bien, entonces acá nace la siguiente pregunta ¿estos objetos en el explorador de archivos se deben ver con alguna extensión especial o cómo?, pues lastimosamente no es así, CoDeSys realiza para cada proyecto un archivo .project el cual comprime todos estos objetos anteriormente explicados, lo vemos así:
 
 ![](https://scontent.fbog2-2.fna.fbcdn.net/v/t1.0-9/73404081_2588872574666886_2010616414804639744_n.jpg?_nc_cat=108&_nc_oc=AQmjOHY1Jd1mkPzIdFYeLrTp5KGVcv1Qo4rmPwudYllNYrLi2uhQnDE0223Ft4epYXw&_nc_ht=scontent.fbog2-2.fna&oh=f383f4b7dda68e36bafad9646809c015&oe=5E5DF339)
  
