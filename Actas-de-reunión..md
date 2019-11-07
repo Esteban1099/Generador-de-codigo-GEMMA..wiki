@@ -43,7 +43,7 @@ Se empapo al grupo sobre el estado del arte del proyecto para tener un mayor con
 
 * Ayudar a mejorar las diapositivas que explican los objetivos, entradas y salidas del generador GEMMA que se va a subir a la WIKI. 
 
-Esfuerzo invertido: 
+### Esfuerzo invertido: 
 
 ### Integrante 3 (Esteban Reyes) 
 
@@ -66,3 +66,199 @@ Esfuerzo invertido:
 * Subir a GitHub el estado del arte del proyecto donde se especifique de manera muy clara el dominio del problema. 
 
 ### Esfuerzo invertido: 
+
+
+# Semana 10. 
+## Quienes se reportaron: 
+
+Los 3 integrantes del grupo. 
+
+## Que se pauto en la reunión: 
+
+Se organizo para que cada integrante del grupo hiciera una de las partes de la entrega. Se presento metamodelo en la reunión para el proyecto Gemma y cada uno de los integrantes del grupo va a dar un archivo OCL para validar el modelo planteado en la reunión. Se dio a conocer los archivos que se esperan generar y se hizo investigación del tema para la documentación.  
+
+## Tareas delegadas: 
+
+### Integrante 1 (Alex Romero) 
+
+### Tareas. 
+
+* Descargar Metamodelo y modelo planteado en la reunión.  
+
+* Generación de consultas para modelo planteado.  
+
+* Participación activa en el diseño de la arquitectura de las aplicaciones a generar.  
+
+* Ayudar en el avance del proyecto y documentarlo en el archivo drive compartido. 
+
+* Ayudar a mejorar la documentación del metamodelo GEMMA que se va a subir a la WIKI. 
+
+* Subir al GitHub el metamodelo y búsquedas OCL planteadas grupalmente con el modelo propuesto. 
+
+* Subir a GitHub documentación del metamodelo y modelo planteado y características de los archivos que se piensan generar. 
+
+### Esfuerzo invertido:  
+
+### Integrante 2 (Johan Prieto) 
+
+### Tareas. 
+
+* Descargar Metamodelo y modelo planteado en la reunión.  
+
+* Generación de consultas para modelo planteado.  
+
+* Participación activa en el diseño de la arquitectura de las aplicaciones a generar.  
+
+* Ayudar en el avance del proyecto y documentarlo en el archivo drive compartido. 
+
+* Ayudar a mejorar la documentación del metamodelo GEMMA que se va a subir a la WIKI. 
+
+* Subir al GitHub el metamodelo y búsquedas OCL planteadas grupalmente con el modelo propuesto. 
+
+* Subir a GitHub documentación del metamodelo y modelo planteado y características de los archivos que se piensan generar. 
+
+### Esfuerzo invertido: 
+
+### Integrante 3 (Esteban Reyes) 
+
+### Tareas. 
+
+* Descargar Metamodelo y modelo planteado en la reunión.  
+
+* Generación de consultas para modelo planteado.  
+
+* Participación activa en el diseño de la arquitectura de las aplicaciones a generar.  
+
+* Ayudar en el avance del proyecto y documentarlo en el archivo drive compartido. 
+
+* Ayudar a mejorar la documentación del metamodelo GEMMA que se va a subir a la WIKI. 
+
+* Subir al GitHub el metamodelo y búsquedas OCL planteadas grupalmente con el modelo propuesto. 
+
+* Subir a GitHub documentación del metamodelo y modelo planteado y características de los archivos que se piensan generar. 
+
+* Como líder del grupo, organizo la información para presentarla formalmente en el GitHub del proyecto.  
+
+### Esfuerzo invertido: 
+
+
+# Semana 11.  
+## Quienes se reportaron: 
+
+Los 3 integrantes del grupo. 
+
+## Que se pauto en la reunión: 
+
+Se organizo para que se creara una cadena de trasformación la cual cuenta con 2 transformaciones importantes, que fueron el editor grafico de este modo poder modelar el GEMMA y finalmente la m2t que genera los archivos expuestos en el alcance del generador de código.  
+
+## Tareas delegadas: 
+
+### Integrante 1 (Alex Romero) 
+
+### Tareas. 
+
+* Creación del archivo odesign para poder plasmar gráficamente la lógica del modelo guía de Gemma. 
+
+* Creación de contenedores y nodos para representar los OM y los macroOM. 
+
+* Creación de las relaciones element based edge las cuales conectaran los OM y los macroOM para darnos paso a la representación de las expresiones binarias que se presentan en esas relaciones. 
+
+* Personalización del toolbox para crear OM y macroOM de manera personalizada. 
+
+* Personalización del toolbox para generar las relaciones y expresiones binarias entre los OM y macroOM. 
+
+* Personalizar toolbox para crear expresiones binarias de manera gráfica. 
+
+* Realizar validaciones para la creación de cada componente tanto en cantidad como en posibles conexiones. 
+
+### Esfuerzo invertido:  
+
+### Integrante 2 (Johan Prieto) 
+
+### Tareas. 
+
+* Creación del archivo odesign para poder plasmar gráficamente la lógica del modelo guía de Gemma. 
+
+* Creación de contenedores y nodos para representar los OM y los macroOM. 
+
+* Creación de las relaciones element based edge las cuales conectaran los OM y los macroOM para darnos paso a la representación de las expresiones binarias que se presentan en esas relaciones. 
+
+* Personalización del toolbox para crear OM y macroOM de manera personalizada. 
+
+* Personalización del toolbox para generar las relaciones y expresiones binarias entre los OM y macroOM. 
+
+* Personalizar toolbox para crear expresiones binarias de manera gráfica. 
+
+* Realizar validaciones para la creación de cada componente tanto en cantidad como en posibles conexiones. 
+
+### Esfuerzo invertido: 
+
+### Integrante 3 (Esteban Reyes) 
+
+### Tareas. 
+
+* Crear los archivos EGL que contienen la generación del código de los siguientes archivos, un XML que contiene el esqueleto base del proyecto el cual puede importar CoDeSys, la creación del archivo GVL con todas las variables globales como se especificó en la WIKI del proyecto, la generación de los archivos para cada OM como se especificó en la WIKI del proyecto y finalmente la creación del archivo GEMMA como la WIKI lo especifica. 
+
+### Esfuerzo invertido: 
+
+
+# Semana 12.  
+## Quienes se reportaron: 
+
+Los 3 integrantes del grupo. 
+
+## Que se pauto en la reunión: 
+
+Se continuo con la organización para la creación de la cadena de trasformación la cual cuenta con el editor grafico creado en Sirius para modelar el GEMMA y finalmente la m2t que genera los archivos expuestos en el alcance del generador de código. Se divide para crear transformaciones y launchs del proyecto para las cadenas. Todas las tareas y pasos deben quedar en el backlog creado por la herramienta propuesta en la reunión.   
+
+## Tareas delegadas: 
+
+# Integrante 1 (Alex Romero) 
+
+# Tareas. 
+
+* Creación de tareas y seguimiento de sprints del proyecto en el backlog con herramienta del grupo.  
+
+* Seguimiento en el proceso de creación del toolbox para el entorno grafico del modelo en sirius.  
+
+* Personalización del toolbox para generar las relaciones y expresiones binarias entre los OM y macroOM. 
+
+* Personalizar toolbox para crear expresiones binarias de manera gráfica. 
+
+* Realizar validaciones para la creación de cada componente tanto en cantidad como en posibles conexiones. 
+
+* Ayuda en la creación de launch configs para automatización de la ejecución de las cadenas.  
+
+### Esfuerzo invertido:  
+
+### Integrante 2 (Johan Prieto) 
+
+### Tareas. 
+
+* Creación de tareas y seguimiento de sprints del proyecto en el backlog con herramienta del grupo.  
+
+* Seguimiento en el proceso de creación del toolbox para el entorno grafico del modelo en sirius.  
+
+* Personalización del toolbox para generar las relaciones y expresiones binarias entre los OM y macroOM. 
+
+* Personalizar toolbox para crear expresiones binarias de manera gráfica. 
+
+* Realizar validaciones para la creación de cada componente tanto en cantidad como en posibles conexiones. 
+
+* Ayuda en la creación de launch configs para automatización de la ejecución de las cadenas. 
+
+### Esfuerzo invertido: 
+
+### Integrante 3 (Esteban Reyes) 
+
+### Tareas. 
+
+* Creación de tareas y seguimiento de sprints del proyecto en el backlog con herramienta del grupo. 
+
+* Creación de launch configs para automatización de la ejecución de las cadenas. 
+
+* Mejorar los archivos EGL para el archivo XML que contiene el esqueleto base del proyecto, revisar he implementar el archivo GVL con todas las variables globales como se especificó en la WIKI del proyecto, la generación de los archivos para cada OM como se especificó en la WIKI del proyecto y finalmente la creación del archivo GEMMA como la WIKI lo especifica. 
+
+### Esfuerzo invertido: 
+
+ 
