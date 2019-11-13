@@ -143,6 +143,7 @@ Se organizo para que cada integrante del grupo hiciera una de las partes de la e
 
 
 # Semana 11.  
+
 ## Quienes se reportaron: 
 
 Los 3 integrantes del grupo. 
@@ -203,6 +204,7 @@ Se organizo para que se creara una cadena de trasformación la cual cuenta con 2
 
 
 # Semana 12.  
+
 ## Quienes se reportaron: 
 
 Los 3 integrantes del grupo. 
@@ -260,5 +262,62 @@ Se continuo con la organización para la creación de la cadena de trasformació
 * Mejorar los archivos EGL para el archivo XML que contiene el esqueleto base del proyecto, revisar he implementar el archivo GVL con todas las variables globales como se especificó en la WIKI del proyecto, la generación de los archivos para cada OM como se especificó en la WIKI del proyecto y finalmente la creación del archivo GEMMA como la WIKI lo especifica. 
 
 ### Esfuerzo invertido: 
+
+
+# Semana 13.  
+
+## Quienes se reportaron: 
+
+Los 3 integrantes del grupo. 
+
+## Que se pauto en la reunión: 
+
+Se organizo de tal manera para que todos los integrantes del grupo podamos incluir nuestras pruebas y se socializa para escoger las mejores para la sustentación del proyecto. Se pacta otra reunión en la semana para mostrar y elegir las pruebas y construir el proyecto de pruebas.   
+
+## Tareas delegadas: 
+
+# Integrante 1 (Alex Romero) 
+
+# Tareas. 
+
+* Creación de tareas y seguimiento de sprints del proyecto en el backlog con herramienta del grupo.  
+
+* Seguimiento en el proceso de creación del toolbox para el entorno grafico del modelo en sirius del proyecto.  
+
+* Creación de pruebas para el archivo XML, probar el código generado por el modelo a texto.  
+
+* Cambios en el modelo y modelo en sirius por el cambio del metamodelo.  
+
+### Esfuerzo invertido: 
+
+# Integrante 2 (Johan Prieto) 
+
+# Tareas. 
+
+* Creación de tareas y seguimiento de sprints del proyecto en el backlog con herramienta del grupo.  
+
+* Seguimiento en el proceso de creación del toolbox para el entorno grafico del modelo en sirius del proyecto.  
+
+* Creación de pruebas para el archivo XML, probar el código generado por el modelo a texto. 
+
+* Cambios en el modelo y modelo en sirius por el cambio del metamodelo.  
+
+### Esfuerzo invertido: 
+
+# Integrante 3 (Esteban Reyes) 
+
+# Tareas. 
+
+* Creación de tareas y seguimiento de sprints del proyecto en el backlog con herramienta del grupo.  
+
+* Seguimiento en el proceso de creación del toolbox para el entorno grafico del modelo en sirius del proyecto.  
+
+* Creación de pruebas para el archivo XML, probar el código generado por el modelo a texto. 
+
+Cambios en el metamodelo GEMMA para mejorar el codigo generado.  
+
+Esfuerzo invertido: 
+
+ 
 
  
