@@ -314,9 +314,9 @@ Se organizo de tal manera para que todos los integrantes del grupo podamos inclu
 
 * Creación de pruebas para el archivo XML, probar el código generado por el modelo a texto. 
 
-Cambios en el metamodelo GEMMA para mejorar el codigo generado.  
+* Cambios en el metamodelo GEMMA para mejorar el codigo generado.  
 
-Esfuerzo invertido: 
+### Esfuerzo invertido: 
 
  
 
