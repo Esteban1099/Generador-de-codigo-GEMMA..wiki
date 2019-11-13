@@ -203,6 +203,8 @@ Se organizo para que se creara una cadena de trasformación la cual cuenta con 2
 ### Esfuerzo invertido: 
 
 
+
+
 # Semana 12.  
 
 ## Quienes se reportaron: 
@@ -262,6 +264,9 @@ Se continuo con la organización para la creación de la cadena de trasformació
 * Mejorar los archivos EGL para el archivo XML que contiene el esqueleto base del proyecto, revisar he implementar el archivo GVL con todas las variables globales como se especificó en la WIKI del proyecto, la generación de los archivos para cada OM como se especificó en la WIKI del proyecto y finalmente la creación del archivo GEMMA como la WIKI lo especifica. 
 
 ### Esfuerzo invertido: 
+
+
+
 
 
 # Semana 13.  
