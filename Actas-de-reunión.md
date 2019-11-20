@@ -265,7 +265,7 @@ Se continuo con la organización para la creación de la cadena de trasformació
 
 ### Esfuerzo invertido: 
 
-# Semana 14.  
+# Semana 13.  
 
 ## Quienes se reportaron: 
 
@@ -314,7 +314,7 @@ Se pacto reunión el día sábado 16 de Agosto de manera presencial en las insta
 
 ### Esfuerzo invertido: 
 
-# Semana 13.  
+# Semana 14.  
 
 ## Quienes se reportaron: 
 
