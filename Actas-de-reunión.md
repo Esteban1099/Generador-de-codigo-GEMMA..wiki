@@ -265,9 +265,54 @@ Se continuo con la organización para la creación de la cadena de trasformació
 
 ### Esfuerzo invertido: 
 
+# Semana 14.  
+
+## Quienes se reportaron: 
+
+Los 3 integrantes del grupo. 
+
+## Que se pauto en la reunión: 
+
+Se pacto reunión el día sábado 16 de Agosto de manera presencial en las instalaciones de la universidad para lograr finalizar el proyecto pero nos encontramos con mas cambios en el metamodelo y varias dificultades para agregar las expresiones binarias en la interfaz gráfica mediante el uso de sirius.
+
+## Tareas delegadas: 
+
+# Integrante 1 (Alex Romero) 
+
+# Tareas.  
+
+* Creación de las expresiones binarias en el toolbox para el entorno grafico del modelo en sirius del proyecto.  
+
+* Creación de pruebas para el archivo XML, probar el código generado por el modelo a texto.  
+
+* Cambios en el modelo en sirius por el cambio del metamodelo.  
+
+### Esfuerzo invertido: 
 
 
+# Integrante 2 (Johan Prieto) 
 
+# Tareas. 
+
+* Creación de tareas y seguimiento de sprints del proyecto en el backlog con herramienta del grupo para el sprint 2.  
+
+* Seguimiento en el proceso de creación del toolbox para el entorno grafico del modelo en sirius del proyecto.  
+
+* Creación de pruebas para el archivo XML, probar el código generado por el modelo a texto. 
+
+### Esfuerzo invertido: 14 horas a la semana.
+
+# Integrante 3 (Esteban Reyes) 
+
+# Tareas. 
+
+* Seguimiento en el proceso de creación del toolbox para el entorno grafico del modelo en sirius del proyecto.  
+
+* Creación de pruebas para el archivo XML, probar el código generado por el modelo a texto. 
+
+* Cambios en el metamodelo GEMMA para mejorar el codigo generado.  
+
+### Esfuerzo invertido: 
 
 # Semana 13.  
 
@@ -307,7 +352,7 @@ Se organizo de tal manera para que todos los integrantes del grupo podamos inclu
 
 * Cambios en el modelo y modelo en sirius por el cambio del metamodelo.  
 
-### Esfuerzo invertido: 
+### Esfuerzo invertido: 8 horas semanales
 
 # Integrante 3 (Esteban Reyes) 
 
@@ -321,8 +366,5 @@ Se organizo de tal manera para que todos los integrantes del grupo podamos inclu
 
 * Cambios en el metamodelo GEMMA para mejorar el codigo generado.  
 
-### Esfuerzo invertido: 
-
- 
-
+### Esfuerzo invertido: 14 horas semanales
  
