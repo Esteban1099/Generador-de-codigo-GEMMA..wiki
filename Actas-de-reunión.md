@@ -172,7 +172,7 @@ Se organizo para que se creara una cadena de trasformación la cual cuenta con 2
 
 * Realizar validaciones para la creación de cada componente tanto en cantidad como en posibles conexiones. 
 
-### Esfuerzo invertido:  
+### Esfuerzo invertido:  12 horas semanales.
 
 ### Integrante 2 (Johan Prieto) 
 
@@ -192,7 +192,7 @@ Se organizo para que se creara una cadena de trasformación la cual cuenta con 2
 
 * Realizar validaciones para la creación de cada componente tanto en cantidad como en posibles conexiones. 
 
-### Esfuerzo invertido: 
+### Esfuerzo invertido: 9 horas semanales.
 
 ### Integrante 3 (Esteban Reyes) 
 
@@ -200,7 +200,7 @@ Se organizo para que se creara una cadena de trasformación la cual cuenta con 2
 
 * Crear los archivos EGL que contienen la generación del código de los siguientes archivos, un XML que contiene el esqueleto base del proyecto el cual puede importar CoDeSys, la creación del archivo GVL con todas las variables globales como se especificó en la WIKI del proyecto, la generación de los archivos para cada OM como se especificó en la WIKI del proyecto y finalmente la creación del archivo GEMMA como la WIKI lo especifica. 
 
-### Esfuerzo invertido: 
+### Esfuerzo invertido: 16 horas semanales.
 
 
 
@@ -233,7 +233,7 @@ Se continuo con la organización para la creación de la cadena de trasformació
 
 * Ayuda en la creación de launch configs para automatización de la ejecución de las cadenas.  
 
-### Esfuerzo invertido:  
+### Esfuerzo invertido:  15 horas semanales.
 
 ### Integrante 2 (Johan Prieto) 
 
@@ -251,7 +251,7 @@ Se continuo con la organización para la creación de la cadena de trasformació
 
 * Ayuda en la creación de launch configs para automatización de la ejecución de las cadenas. 
 
-### Esfuerzo invertido: 
+### Esfuerzo invertido: 10 horas semanales.
 
 ### Integrante 3 (Esteban Reyes) 
 
@@ -263,7 +263,7 @@ Se continuo con la organización para la creación de la cadena de trasformació
 
 * Mejorar los archivos EGL para el archivo XML que contiene el esqueleto base del proyecto, revisar he implementar el archivo GVL con todas las variables globales como se especificó en la WIKI del proyecto, la generación de los archivos para cada OM como se especificó en la WIKI del proyecto y finalmente la creación del archivo GEMMA como la WIKI lo especifica. 
 
-### Esfuerzo invertido: 
+### Esfuerzo invertido: 11 horas semanales.
 
 # Semana 13.  
 
@@ -287,8 +287,7 @@ Se pacto reunión el día sábado 16 de Agosto de manera presencial en las insta
 
 * Cambios en el modelo en sirius por el cambio del metamodelo.  
 
-### Esfuerzo invertido: 
-
+### Esfuerzo invertido: 11 horas semanales.
 
 # Integrante 2 (Johan Prieto) 
 
@@ -312,7 +311,7 @@ Se pacto reunión el día sábado 16 de Agosto de manera presencial en las insta
 
 * Cambios en el metamodelo GEMMA para mejorar el codigo generado.  
 
-### Esfuerzo invertido: 
+### Esfuerzo invertido: 13 horas semanales.
 
 # Semana 14.  
 
@@ -338,7 +337,7 @@ Se organizo de tal manera para que todos los integrantes del grupo podamos inclu
 
 * Cambios en el modelo y modelo en sirius por el cambio del metamodelo.  
 
-### Esfuerzo invertido: 
+### Esfuerzo invertido: 14 horas semanales.
 
 # Integrante 2 (Johan Prieto) 
 
